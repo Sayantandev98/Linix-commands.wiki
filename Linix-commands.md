@@ -20,7 +20,7 @@ Command: Ls -ltr
 
 Command: cd root
 
-# 5. What is the puropose of the below commands
+# 5. What is the purpose of the below commands
 
 * /bin: It contains essential user binaries — basic command-line programs that are required for all users. It Contains core utilities needed to boot the system and run in single-user mode.
 
@@ -86,3 +86,14 @@ cat File1.txt
 
 ![image](https://github.com/user-attachments/assets/cf214728-1953-48da-a09e-ecb985c271ca)
 
+* To delete the files: 'rm' command
+
+rm File1.txt
+
+* To delete batch files: 'rm -r'
+
+rm -r .logs*
+
+* To delete batch files without confirmation prompt: 'rm -rf'
+
+rm -rf .logs*
